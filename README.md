@@ -38,7 +38,7 @@ ThinhDost@github
 🔭 Focus: 2nd year Cybersecurity Student
 👯 Collaborations: CloudSec & DevOps
 🌱 Learning: Cloud Fundamentals & Web Pentesting
-⚡ Motivation: Room full of anime figures 🥹✨
+⚡ Motivation: Myself 🥹✨
 ```
 </p>
 
